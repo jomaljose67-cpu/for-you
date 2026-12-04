@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Rafu</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Caveat:wght@600&family=Nunito:wght@400;600&display=swap">
+<style>
+:root{--bg:#0b060f;--plum:#241032;--pink:#ff7eb6;--lilac:#b48cff;--cream:#fbeaf2;--mut:#c9b4d6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:inherit}
+body{margin:0;background:radial-gradient(1200px 700px at 50% -10%,#3a1650 0%,var(--bg) 60%) fixed;color:var(--cream);font:400 17px/1.8 Nunito,system-ui,sans-serif}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+.hand{font-family:Caveat,'Segoe Script',cursive;color:var(--pink)}
+section{max-width:680px;margin:0 auto;padding:72px 24px}
+.hero{text-align:center;padding-top:56px;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero .hand{font-size:28px}
+.hero h1{font-size:clamp(76px,22vw,150px);font-style:italic;letter-spacing:-2px;background:linear-gradient(120deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .1em}
+.arch{width:min(260px,64vw);aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;border:2px solid var(--pink);box-shadow:0 0 60px #ff7eb655;margin:28px 0}
+.arch img,.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.sub{color:var(--mut);max-width:30em}
+.count{display:flex;gap:10px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.count div{background:var(--plum);border:1px solid #ffffff1f;border-radius:14px;padding:10px 16px;min-width:76px}
+.count b{display:block;font:700 30px 'Cormorant Garamond',serif;color:var(--pink)}
+.count span{font-size:13px;color:var(--mut)}
+h2{font-size:clamp(34px,8vw,48px);margin-bottom:10px}
+.road{position:relative;margin:34px 0 0 34px;border-left:2px dashed #ff7eb680;padding-left:30px}
+.road article{margin-bottom:52px}
+.road h3{font-size:28px;color:var(--pink);margin-bottom:6px;font-style:italic}
+.road p{margin:0 0 12px}
+.car{position:absolute;left:-17px;top:0;font-size:26px;transition:top .2s linear;transform:scaleX(-1)}
+.date{font-size:15px;color:var(--lilac)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.chips span{background:linear-gradient(135deg,#3a1550,#2a0f3a);border:1px solid #b48cff55;border-radius:999px;padding:10px 20px;font-size:18px}
+.gal{display:grid;gap:16px;grid-template-columns:1fr 1fr;margin-top:26px}
+.ph{margin:0;border-radius:18px;overflow:hidden;border:1px solid #ffffff22;aspect-ratio:4/5;position:relative}
+.ph:nth-child(2){margin-top:34px}.ph:nth-child(3){margin-top:-34px}
+.ph figcaption{position:absolute;inset:auto 0 0;padding:26px 12px 10px;background:linear-gradient(transparent,#000c);font:600 22px Caveat,cursive;color:#fff}
+.big{background:linear-gradient(160deg,#321247,#1a0a26);border:1px solid #ff7eb64d;border-radius:28px;padding:34px 26px;text-align:center}
+.big .num{font:italic 700 84px/1 'Cormorant Garamond',serif;color:var(--pink)}
+.letter{background:#fbeaf2;color:#2a1236;border-radius:6px 28px 6px 28px;padding:40px 28px;font:500 21px/1.85 'Cormorant Garamond',Georgia,serif;box-shadow:0 20px 60px #0009}
+.letter p{margin:0 0 16px}.letter .hand{color:#c2306f;font-size:30px}
+.fin{text-align:center}
+button{font:700 19px Nunito,sans-serif;color:#fff;background:linear-gradient(120deg,#ff5fa2,#9a63ff);border:0;border-radius:999px;padding:16px 34px;cursor:pointer;box-shadow:0 10px 40px #ff5fa266}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#gift{max-height:0;overflow:hidden;opacity:0;transition:max-height 1s,opacity 1s}
+#gift.on{max-height:700px;opacity:1}
+#gift h2{font-size:clamp(40px,11vw,68px);font-style:italic;margin:30px 0 8px}
+.h{position:fixed;bottom:-30px;pointer-events:none;z-index:9;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.car{transition:none}.h{display:none}}
+</style></head><body>
+
+<section class="hero">
+<div class="hand">December 5th, just for you</div>
+<div class="arch"><img src="images/3.jpg" alt="Rafu"></div>
+<h1>Rafu</h1>
+<h2 style="font-size:clamp(26px,6vw,36px);font-style:italic;font-weight:500">Happy Birthday, my love</h2>
+<p class="sub">I made you something small to hold what I can’t always say out loud. Scroll slowly. Every part of it is about us.</p>
+<div class="count" aria-label="Time together"><div><b id="d">0</b><span>days together</span></div><div><b id="h">0</b><span>hours</span></div><div><b id="m">0</b><span>minutes</span></div></div>
+<p class="hand" style="margin-top:20px;font-size:22px">…and I wish it was forever already</p>
+</section>
+
+<section>
+<h2>How it all started</h2>
+<p class="sub">Every love story has a first page. Ours started on a school bus, which is honestly so us.</p>
+<div class="road" id="road"><div class="car" id="car">🚗</div>
+<article><h3>The bus</h3><div class="date">After my 10th</div>
+<p>I joined a new school, new faces, new everything, and I was nervous. Then I got on the bus, and there you were.</p>
+<p>I don’t know how else to say it: it was love at first sight. I just looked at you and something in me went quiet and then very loud at the same time.</p></article>
+<article><h3>When I said I was over it</h3><div class="date">The silly part</div>
+<p>Then I didn’t like how you acted, and I told myself I was done. I tried to forget you. I really did.</p>
+<p>Spoiler: I’m terrible at forgetting you. I just didn’t know that yet.</p></article>
+<article><h3>That one text</h3><div class="date">About a week before us</div>
+<p>You texted me. One week of talking, and every message made me want to open my phone faster. I think my heart knew way before I admitted it.</p></article>
+<article><h3>October 19th</h3><div class="date">The day we became us</div>
+<p>This is the date I’d circle on every calendar for the rest of my life. The day you became mine and I became yours.</p>
+<p>The girl from the bus, the one I couldn’t forget, was finally my girlfriend. I still smile like an idiot thinking about it.</p></article>
+<article><h3>Our 15 minutes</h3><div class="date">After your tuition</div>
+<p>Your tuition ends, and for fifteen minutes the whole world is just you and me. A hug that fixes my entire day.</p>
+<p>It’s the shortest time and the best part of everything. Then you go home, and I start counting until the next one.</p></article>
+</div>
+</section>
+
+<section>
+<div class="big"><div class="num">15</div>
+<h3 style="font-size:30px;margin:8px 0 12px">minutes that feel like forever</h3>
+<p style="margin:0;color:var(--mut)">Some people need a whole day to make someone happy. You do it in fifteen minutes and a hug. That’s your superpower, Rafu.</p></div>
+</section>
+
+<section>
+<h2>Things that are so you</h2>
+<p class="sub">I notice everything about you. Even the little stuff. Especially the little stuff.</p>
+<div class="chips"><span>🚗 Cars</span><span>🏸 Badminton</span><span>🤗 Hugs</span><span>👗 Dresses</span><span>🌸 Flowers</span><span>🖤 Black</span><span>💗 Pink</span><span>💜 Purple</span></div>
+<p style="margin-top:26px">You love cars, so I hope our road is a really long one. You love badminton, so I’ll always happily lose to you. And you love hugs, so you’ll never run out of them, not while I’m around.</p>
+</section>
+
+<section>
+<h2>Some of my favourite you</h2>
+<div class="gal">
+<figure class="ph"><img src="images/2.jpg" alt=""><figcaption>that smile</figcaption></figure>
+<figure class="ph"><img src="images/4.jpg" alt=""><figcaption>so pretty in red</figcaption></figure>
+<figure class="ph"><img src="images/5.jpg" alt=""><figcaption>cafe days</figcaption></figure>
+<figure class="ph"><img src="images/1.jpg" alt=""><figcaption>my girl</figcaption></figure>
+</div>
+</section>
+
+<section>
+<h2>A letter for my Rafu</h2><br>
+<div class="letter">
+<p>Rafu,</p>
+<p>Happy birthday to the girl who walked onto my school bus and quietly rearranged my whole life.</p>
+<p>I used to think I could forget you. I was so wrong. You came back into my life with one text, and I’ve been grateful ever since.</p>
+<p>You make ordinary days feel soft. A fifteen minute hug from you is better than anything else I’ve ever had. When you leave for home, I carry the warmth of it all the way until I see you again.</p>
+<p>I’m not perfect, but I promise to be the person who is always on your side, who makes you laugh, who listens, who stays.</p>
+<p>I hope this year gives you every flower, every car you dream about, every win on the badminton court, and more hugs than you can count. You deserve every good thing.</p>
+<p>I love you so much, my Rafu. Today and all the days after.</p>
+<p class="hand">Forever yours ♡</p>
+</div>
+</section>
+
+<section class="fin">
+<p class="hand" style="font-size:26px">one last thing…</p>
+<button id="go">Open your gift 🎁</button>
+<div id="gift"><h2>I love you, Rafu</h2>
+<p class="sub" style="margin:0 auto">Happy 5th December. Come find me after your tuition today, there’s a hug waiting. And maybe something else too.</p></div>
+</section>
+
+<script>
+(function(){
+var s=new Date(2026,9,19);
+function t(){var ms=Date.now()-s,m=Math.floor(ms/6e4);d.textContent=Math.floor(m/1440);h.textContent=Math.floor(m/60);document.getElementById('m').textContent=m.toLocaleString()}
+t();setInterval(t,3e4);
+var r=document.getElementById('road'),c=document.getElementById('car');
+function sc(){var b=r.getBoundingClientRect(),p=(innerHeight*.5-b.top)/b.height;p=Math.max(0,Math.min(1,p));c.style.top=(p*(b.height-30))+'px'}
+addEventListener('scroll',sc,{passive:true});sc();
+document.getElementById('go').onclick=function(){
+document.getElementById('gift').classList.add('on');this.style.display='none';
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var e=['💗','💜','🖤','🌸','🚗','🏸'];
+for(var i=0;i<46;i++){var x=document.createElement('div');x.className='h';x.textContent=e[i%6];
+x.style.left=Math.random()*100+'vw';x.style.fontSize=(16+Math.random()*24)+'px';
+x.style.animationDuration=(3+Math.random()*4)+'s';x.style.animationDelay=Math.random()*1.5+'s';
+document.body.appendChild(x);setTimeout(function(n){n.remove()},9e3,x)}
+};
+})();
+</script>
+</body></html>
